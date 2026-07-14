@@ -1,0 +1,541 @@
+/* ======================================
+   MOBILE (Default Styles)
+   ====================================== */
+:root {
+    --white: #ffffff;
+    --black: #000000;
+    --gold: #d69e3d;
+    --brown: #966f2c;
+    --cream: #f3f0e9;
+    --max-width: 1200px;
+}
+
+body {
+    font-family: "Karla", sans-serif;
+    background-color: var(--cream);
+    color: var(--black);
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+nav {
+    font-family: "Lato", sans-serif;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: 2rem;
+    line-height: 1.1;
+}
+
+h2 {
+    font-size: 1.75rem;
+    line-height: 1.15;
+}
+
+h3 {
+    font-size: 1.375rem;
+    line-height: 1.2;
+}
+
+p {
+    font-size: 1rem;
+}
+
+.wrapper {
+    width: 90%;
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.section-padding {
+    padding: 3rem 0;
+}
+
+.center {
+    text-align: center;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 1rem;
+    z-index: 9999;
+    background-color: var(--white);
+    color: var(--black);
+    padding: 1rem;
+}
+
+.skip-link:focus {
+    left: 1rem;
+}
+
+.site-header {
+    background-color: var(--black);
+    padding: 1rem 0;
+}
+
+.header-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo img {
+    width: 120px;
+}
+
+.main-nav ul {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.main-nav a {
+    color: var(--white);
+    font-weight: 900;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a:focus {
+    color: var(--gold);
+}
+
+.hero {
+    position: relative;
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: var(--white);
+    overflow: hidden;
+}
+
+.hero-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 720px;
+    animation: heroFade 1s ease-in-out;
+}
+
+.hero-content h1 {
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    margin-bottom: 1.5rem;
+}
+
+.btn {
+    display: inline-block;
+    font-family: "Karla", sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 0.9rem 1.5rem;
+    font-size: 0.85rem;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-light {
+    background-color: var(--white);
+    color: var(--black);
+}
+
+.btn-light:hover,
+.btn-light:focus {
+    background-color: var(--gold);
+    color: var(--white);
+}
+
+@keyframes heroFade {
+    from {
+        opacity: 0;
+        transform: translateY(1.5rem);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08rem;
+    font-size: 0.85rem;
+    margin-bottom: 0.5rem;
+}
+
+.welcome h2 {
+    max-width: 650px;
+    margin-bottom: 2rem;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.gallery img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+
+.gallery img:first-child {
+    grid-column: 1 / -1;
+    height: 300px;
+}
+
+.offer {
+    text-align: center;
+}
+
+.features {
+    display: grid;
+    gap: 2.5rem;
+    margin-top: 2rem;
+}
+
+.features article {
+    max-width: 330px;
+    margin: 0 auto;
+}
+
+.features img {
+    width: 72px;
+    margin: 0 auto 1rem;
+}
+
+.features h3 {
+    margin-bottom: 0.75rem;
+}
+
+.cta {
+    color: var(--white);
+    padding: 0;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+        url("../images/coffee-shop.jpeg");
+    background-size: cover;
+    background-position: center;
+}
+
+.cta article {
+    min-height: 260px;
+    padding: 2rem;
+    display: grid;
+    place-content: center;
+    text-align: center;
+   background-image: none;
+}
+
+.cta h2 {
+    color: var(--white);
+    margin-bottom: 1.5rem;
+}
+
+.btn-outline {
+    border: 2px solid var(--white);
+    color: var(--white);
+    background-color: transparent;
+}
+
+.btn-outline:hover,
+.btn-outline:focus {
+    background-color: var(--gold);
+    border-color: var(--gold);
+    color: var(--white);
+}
+
+.about-wrapper {
+    display: grid;
+    gap: 2rem;
+    align-items: center;
+}
+
+.about img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-content p {
+    margin-bottom: 1rem;
+}
+
+.btn-dark {
+    background-color: var(--black);
+    color: var(--white);
+}
+
+.btn-dark:hover,
+.btn-dark:focus {
+    background-color: var(--gold);
+    color: var(--white);
+}
+
+.testimonials {
+    background-color: var(--black);
+    color: var(--white);
+}
+
+.testimonials h2 {
+    color: var(--white);
+    margin-bottom: 2rem;
+}
+
+.testimonial-grid {
+    display: grid;
+    gap: 1rem;
+}
+
+.testimonial-grid article {
+    position: relative;
+    min-height: 420px;
+    overflow: hidden;
+}
+
+.testimonial-grid article > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.testimonial-grid article > div {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 1.5rem;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.9));
+}
+
+.testimonial-grid h3 {
+    color: var(--gold);
+    margin-top: 1rem;
+}
+
+footer {
+    background-color: var(--black);
+    color: var(--white);
+    text-align: center;
+    padding: 1.5rem;
+    border-top: 1px solid #333;
+}
+
+/* ======================================
+   TABLET (768px and up)
+   ====================================== */
+
+@media (min-width: 768px) {
+    h1 {
+        font-size: 3rem;
+    }
+
+    h2 {
+        font-size: 2.375rem;
+    }
+
+    h3 {
+        font-size: 1.75rem;
+    }
+
+    .section-padding {
+        padding: 4rem 0;
+    }
+
+    .header-wrapper {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .logo img {
+        width: 150px;
+    }
+
+    .hero {
+        min-height: 620px;
+    }
+
+    .hero-content {
+        max-width: 760px;
+    }
+
+    .gallery {
+        grid-template-columns:2fr 1fr 1fr;
+        grid-template-rows: repeat(2, 180px);
+    }
+
+    .gallery img:first-child {
+        grid-column: 1;
+        grid-row: 1 / 3;
+    }
+
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+        align-items: start;
+    }
+
+    .features article:last-child {
+    grid-column: 1 / -1;
+}
+
+.cta {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+        url("../images/coffee-shop.jpeg");
+    background-size: cover;
+    background-position: center;
+    padding: 0;
+}
+
+    .cta-wrapper {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .cta article {
+    min-height: 230px;
+    background-image: none;
+    padding: 2rem;
+}
+
+    .about-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonial-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .testimonial-grid article:last-child {
+    grid-column: 1 / -1;
+}
+}
+
+/* ======================================
+   DESKTOP (1200px and up)
+   ====================================== */
+@media (min-width: 1200px) {
+    h1 {
+        font-size: 3.875rem;
+    }
+
+    h2 {
+        font-size: 3rem;
+    }
+
+    h3 {
+        font-size: 2rem;
+    }
+
+    .section-padding {
+        padding: 5rem 0;
+    }
+
+    .logo img {
+        width: 180px;
+    }
+
+    .hero {
+        min-height: 720px;
+    }
+
+    .hero-content {
+        max-width: 850px;
+    }
+
+   .gallery {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: 260px 260px;
+    gap: 1rem;
+}
+
+.gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery img:first-child {
+    grid-column: 1 / 2;
+    grid-row: 1 / 3;
+    height: 100%;
+}
+
+    .cta article {
+        min-height: 360px;
+    }
+
+    .testimonial-grid article {
+        min-height: 470px;
+    }
+
+    .features {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.features article:last-child {
+    grid-column: auto;
+}
+
+.cta {
+    background-image: none;
+    background-color: var(--black);
+    padding: 3rem 0;
+}
+
+.cta-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.cta article {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+        url("../images/coffee-shop.jpeg");
+    background-size: cover;
+    background-position: center;
+}
+
+.about-wrapper {
+    grid-template-columns: 1fr 1fr;
+}
+
+.testimonial-grid {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.testimonial-grid article:last-child {
+    grid-column: auto;
+}
+
+}
+
